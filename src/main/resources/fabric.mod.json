@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sanr-ai",
+  "version": "2.9.0",
+  "name": "Sanr AI",
+  "description": "服务端内置 MC 知识问答 + 计算器机器人，聊天栏 @sanr 触发，零联网零依赖。",
+  "authors": ["Ansanr"],
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.ansanr.ai.SanrAi"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": ">=26.2",
+    "fabric-api": "*"
+  }
+}
